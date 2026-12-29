@@ -20,7 +20,7 @@ if(do.output) txtStop()
 
 ## read data
 if(do.output) txtStart("output/lspartition_2.txt")
-data <- read.csv("bikesharing.csv", header = TRUE)
+data <- read.csv("bikeSharing.csv", header = TRUE)
 summary(data)
 if(do.output) txtStop()
 
